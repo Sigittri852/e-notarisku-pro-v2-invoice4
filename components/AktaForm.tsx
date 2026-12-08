@@ -33,6 +33,8 @@ const landTypes = [
   "APHT",
   "Akta Inbreng",
   "Akta Tukar-Menukar",
+  "Akta Pernyataan Waris", // <- Tambahkan jika butuh kolom Sertipikat/NOP/BPHTB
+  // "Akta Fidusia",        // <- Opsional, aktifkan hanya jika ingin kolom tanah muncul juga
 ];
 
 const emptyPihak = (): PihakAkta[] =>
