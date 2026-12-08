@@ -58,18 +58,18 @@ export async function GET(_: Request, { params }: { params: Promise<{ id: string
   await addLogo("/logo-ini.svg", leftLogoX, y + 4, logoSize);
   await addLogo("/logo-ippat.svg", secondLogoX, y + 4, logoSize);
 
-  const officeX = secondLogoX + logoSize + 14;
+  const officeX = secondLogoX + logoSize + 22;
   const rightColWidth = 115;
   const maxOfficeWidth = rightX - rightColWidth - officeX;
 
   doc.setTextColor(19, 38, 75);
   doc.setFont("helvetica", "bold");
-  doc.setFontSize(17);
+  doc.setFontSize(15.5);
   doc.text("KANTOR NOTARIS", officeX, y + 20);
 
-  doc.setFontSize(14.5);
+  doc.setFontSize(13.5);
   const nameLines = doc.splitTextToSize(`PPAT ${namaPejabat}`, maxOfficeWidth);
-  doc.text(nameLines, officeX, y + 39);
+  doc.text(nameLines, officeX, y + 38);
 
   let infoY = y + 39 + nameLines.length * 16;
   doc.setFont("helvetica", "normal");
